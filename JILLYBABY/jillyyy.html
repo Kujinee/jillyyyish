@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Babyy ❤️</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for FULL SCREEN COVERAGE */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden; /* Prevent body scroll bars */
+            background-color: #f0f2f5;
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        }
+
+        .app-screen {
+            /* Now takes up the entire viewport */
+            background-color: #ffffff;
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            position: relative; 
+        }
+
+        .content-area {
+            flex-grow: 1;
+            overflow-y: auto;
+            padding: 1rem;
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+
+        .content-area::-webkit-scrollbar {
+            display: none; /* Chrome, Safari, Opera */
+        }
+
+        .tab-button.active {
+            color: #ec4899; /* Pink-500 */
+            border-top: 2px solid #ec4899;
+        }
+
+        /* Modal specific styling */
+        .modal {
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 100;
+        }
+        .modal-content {
+            max-height: 80vh;
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- APP SCREEN - Now full screen -->
+    <div class="app-screen">
+
+        <!-- App Header/Title -->
+        <header class="p-4 bg-pink-50 text-center shadow-md">
+            <h1 class="text-xl font-bold text-pink-600">My Only One 💖</h1>
+            <p class="text-xs text-gray-500">A special message from me</p>
+        </header>
+
+        <!-- Main Content Area: Message Tab -->
+        <div id="message-tab" class="content-area" data-tab="message">
+            <div class="bg-pink-100 p-4 rounded-xl shadow-lg transition duration-300">
+                <p class="text-sm italic text-pink-700 mb-4">
+                    (To read the message, please click the floating envelope below or use the 'Message' tab after closing this prompt!)
+                </p>
+                <h2 class="text-2xl font-extrabold text-pink-600 mb-3">You are my constant, Love.</h2>
+                <div id="full-message" class="text-gray-700 whitespace-pre-wrap leading-relaxed text-base hidden">
+                    <!-- THE USER'S MESSAGE -->
+                    Loveyyyyy babyyyyyyyyyyyy BABY LIANYYY I swear 2025 is almost ending and all I can think about is YOU HAHAHAHAHA like legit ikaw ra jud gihapon akong constant since the start of this year and I dont even know how to explain it properly but GRABE JUD LOVE I LOVE YOU SO MUCH
+                    Like every time I look back sa mga moments nato this year I’m like bruh why am I so obsessed with you pero di man nako ma stop HAHAHAHAHA it’s so funny but also so real kay love wala ko nag try maging clingy pero mao man jud akong nature basta ikaw I always wanna talk to you I always wanna be near you I always wanna hear from you kay kung dili murag something is missing sa akong whole day
+                    And love ba like every time naay new month mo pass I feel like I love you even more like HOW HAHAHAHA I didn’t even know pwede pa diay ma increase ang feelings pero apparently oo jud kay ikaw man good you make everything feel lighter you make everything feel important you make everything feel like ay ok ra ang life kay naa ka
+                    And now nga almost tapos na ang 2025 I just wanna say thank you love thank you nga you stayed this year thank you nga you let me love you thank you nga you cared for me thank you nga you didn’t give up on me even sa times nga grabe nako ka kulit or clingy or overthinking HAHAHAHA sorry love pero mao jud na ako basta ikaw
+                    I swear love I want more memories with you next year like ACTUALLY MORE MORE HAHAHAHA more nights talking about random stuff more days laughing about nonsense more moments nga mag storya lang ta then murag comfy kaayo more kaayo tanan kay ikaw akong kauban
+                    And love honestly ha I see myself going through 2026 with you like legit I can imagine it already HAHAHAHA like mag celebrate new years ta together mag joke ta again about our old moments mag plano ta maybe even mag date ta sa places we haven’t been to I just want you there sa akong next years ba
+                    I love you in a way nga dili chill HAHAHAHA like sorry love pero di ko chill sa imo I think about you always I miss you even if kaka chat lang nato five minutes ago I want your presence your voice your hugs your everything murag OA pero who cares HAHAHAHA ikaw man gud
+                    And love ayaw nakong biya e pls HAHAHAHA di nako kabalo unsaon pag explain pero like ikaw na jud akong pinaka favorite na person ever you make me feel safe you make me feel happy you make me feel loved and I wanna give that back sa imo everyday
+                    More memories to come love more moments more tawanan more ka clingy nako HAHAHAHA and more ka love nako kay di pa jud ko tapos ana I promise
+                    Before mu end ang 2025 love let me say it in the most honest way I can
+                    I LOVE YOU LIKE CRAZY HAHAHAHA like TOTOO JUD
+
+                    And im not stopping, never jud my lianyyyyyyyyyyy
+                    KAY IKAW NA JUD ALWAYS
+                    <!-- END OF MESSAGE -->
+                </div>
+                <button onclick="toggleMessage()" class="mt-4 w-full bg-pink-500 hover:bg-pink-600 text-white font-semibold py-2 px-4 rounded-lg transition duration-200">
+                    <span id="toggle-btn-text">Read Full Message</span>
+                </button>
+            </div>
+        </div> <!-- end of message-tab -->
+
+        <!-- Floating Button to Open Modal (FIXED to viewport for fullscreen app) -->
+        <!-- Note: This button is placed outside the flow of content for fixed positioning -->
+        
+        <!-- Appreciation/Photos Tab -->
+        <div id="appreciation-tab" class="content-area hidden" data-tab="appreciation">
+            <h2 class="text-2xl font-bold text-indigo-600 mb-4 border-b pb-2">Why I Appreciate You 🥺</h2>
+            
+            <div class="space-y-6">
+                <!-- Appreciation Point 1 -->
+                <div class="bg-indigo-50 p-4 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-semibold text-indigo-800 mb-2">Your Smile and Laughter</h3>
+                    <p class="text-gray-600 mb-3">It's the best sound in the world. It genuinely makes any bad day instantly better. Thank you for being so full of light.</p>
+                    <div class="relative w-full h-48 bg-gray-200 rounded-lg overflow-hidden border-2 border-indigo-300 flex items-center justify-center text-center text-sm italic text-gray-500">
+                        <!-- RELATIVE PATH FOR PHOTO 1 -->
+                        <img src="photo_1.jpg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e0e7ff/4338ca?text=Photo+1+Missing';" alt="Your Favorite Smile" class="w-full h-full object-cover">
+                    </div>
+                    <p class="mt-2 text-xs text-indigo-500">**I LOVE LOVE LOVE LOVE LOVE LOVE LOVE LOVE YOU ALWAYYSSS MWAMWA**</p>
+                </div>
+
+                <!-- Appreciation Point 2 -->
+                <div class="bg-indigo-50 p-4 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-semibold text-indigo-800 mb-2">Our Adventures Together</h3>
+                    <p class="text-gray-600 mb-3">Whether we're just talking or out on a date, every moment is an adventure. I treasure every memory we've made this year.</p>
+                    <div class="relative w-full h-48 bg-gray-200 rounded-lg overflow-hidden border-2 border-indigo-300 flex items-center justify-center text-center text-sm italic text-gray-500">
+                        <!-- RELATIVE PATH FOR PHOTO 2 -->
+                        <img src="photo_2.jpg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e0e7ff/4338ca?text=Photo+2+Missing';" alt="A Couple Selfie" class="w-full h-full object-cover">
+                    </div>
+                    <p class="mt-2 text-xs text-indigo-500">**MINGAWON KO SAIMO EVERYDAYY MWAMWA**</p>
+                </div>
+
+                <!-- Appreciation Point 3 -->
+                <div class="bg-indigo-50 p-4 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-semibold text-indigo-800 mb-2">Your Patience and Care</h3>
+                    <p class="text-gray-600 mb-3">Thank you for accepting all my kulit and overthinking. You are the most understanding person I know.</p>
+                    <div class="relative w-full h-48 bg-gray-200 rounded-lg overflow-hidden border-2 border-indigo-300 flex items-center justify-center text-center text-sm italic text-gray-500">
+                        <!-- RELATIVE PATH FOR PHOTO 3 -->
+                        <img src="photo_3.jpg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e0e7ff/4338ca?text=Photo+3+Missing';" alt="A Cute Photo of Her" class="w-full h-full object-cover">
+                    </div>
+                    <p class="mt-2 text-xs text-indigo-500">**I LOVE YOUUUUU**</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation Bar -->
+        <nav class="flex justify-around items-center h-16 bg-white border-t border-gray-200 shadow-xl">
+            <button class="tab-button flex flex-col items-center justify-center p-2 text-gray-400 active" data-target="message">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z" />
+                </svg>
+                <span class="text-xs">Message</span>
+            </button>
+            <button class="tab-button flex flex-col items-center justify-center p-2 text-gray-400" data-target="appreciation">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+                <span class="text-xs">Appreciation</span>
+            </button>
+        </nav>
+
+    </div>
+    <!-- END APP SCREEN -->
+
+    <!-- Floating Button to Open Modal (FIXED to viewport for fullscreen app) -->
+    <button id="floating-btn" class="fixed bottom-20 right-5 bg-pink-500 text-white p-3 rounded-full shadow-xl hover:bg-pink-600 transition duration-300 z-40" onclick="showModal()">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+    </button>
+
+
+    <!-- Background Music Element -->
+    <audio id="background-music" loop>
+        <!-- RELATIVE PATH FOR AUDIO -->
+        <source src="music.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Welcome Modal (Initial Pop-up) -->
+    <div id="welcome-modal" class="modal fixed inset-0 flex items-center justify-center transition-opacity duration-300">
+        <div class="modal-content bg-white p-6 rounded-3xl shadow-2xl m-4 w-full max-w-sm overflow-y-auto">
+            <h2 class="text-3xl font-bold text-center text-pink-600 mb-4">A Special Surprise!</h2>
+            <p class="text-gray-700 mb-6 text-center">
+                Before you explore the app, here is a quick note just for you, my love.
+            </p>
+            <div class="bg-pink-50 p-4 rounded-xl text-center shadow-inner mb-6">
+                <p class="text-sm italic text-pink-800 font-medium">
+                    "IKAW NA JUD ALWAYS"
+                </p>
+            </div>
+            
+            <button onclick="hideModalAndShowContent()" class="w-full bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 rounded-xl shadow-lg transition duration-200">
+                Open The App!
+            </button>
+        </div>
+    </div>
+
+
+    <script>
+        // --- JAVASCRIPT LOGIC ---
+        const messageTabContent = document.getElementById('message-tab');
+        const appreciationTabContent = document.getElementById('appreciation-tab');
+        const tabButtons = document.querySelectorAll('.tab-button');
+        const welcomeModal = document.getElementById('welcome-modal');
+        const fullMessageDiv = document.getElementById('full-message');
+        const toggleBtnText = document.getElementById('toggle-btn-text');
+        const backgroundMusic = document.getElementById('background-music');
+
+        // Function to play music after user interaction
+        function playBackgroundMusic() {
+            if (backgroundMusic) {
+                // Attempt to play music, triggered by user click (Open The App!)
+                backgroundMusic.play().catch(error => {
+                    console.warn("Autoplay was blocked or music file not found.", error);
+                });
+            }
+        }
+
+
+        // Function to handle tab switching
+        function switchTab(targetTab) {
+            // Hide all content areas
+            document.querySelectorAll('.content-area').forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Show the target content area
+            document.getElementById(`${targetTab}-tab`).classList.remove('hidden');
+
+            // Update active button state
+            tabButtons.forEach(button => {
+                button.classList.remove('active');
+                if (button.getAttribute('data-target') === targetTab) {
+                    button.classList.add('active');
+                }
+            });
+        }
+
+        // Add event listeners to tab buttons
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                switchTab(button.getAttribute('data-target'));
+            });
+        });
+
+        // Function to toggle the full message visibility
+        function toggleMessage() {
+            if (fullMessageDiv.classList.contains('hidden')) {
+                fullMessageDiv.classList.remove('hidden');
+                toggleBtnText.textContent = 'Hide Message';
+                // Scroll to top of the message content when opened
+                messageTabContent.scrollTo(0, 0); 
+            } else {
+                fullMessageDiv.classList.add('hidden');
+                toggleBtnText.textContent = 'Read Full Message';
+            }
+        }
+
+        // Function to hide the modal and initialize the app
+        function hideModalAndShowContent() {
+            welcomeModal.classList.add('opacity-0');
+            setTimeout(() => {
+                welcomeModal.classList.add('hidden');
+            }, 300); // Matches the transition duration
+            
+            // Start playing music immediately after user interaction
+            playBackgroundMusic();
+
+            // Ensure the initial tab (message) is visible
+            switchTab('message');
+        }
+        
+        // Function to explicitly show the modal (for the floating button)
+        function showModal() {
+            welcomeModal.classList.remove('hidden');
+            setTimeout(() => {
+                welcomeModal.classList.remove('opacity-0');
+            }, 10);
+        }
+
+        // Initialize: Hide the modal on load, then display after transition effect
+        window.onload = () => {
+            // Check if the modal exists before trying to show it
+            if (welcomeModal) {
+                 // Make sure the modal is visible by default but set to transparent
+                welcomeModal.classList.remove('hidden');
+                welcomeModal.classList.add('opacity-0');
+
+                // Wait a moment and then make it fully opaque
+                setTimeout(() => {
+                    welcomeModal.classList.remove('opacity-0');
+                }, 10);
+            }
+        };
+
+    </script>
+
+</body>
+</html>
